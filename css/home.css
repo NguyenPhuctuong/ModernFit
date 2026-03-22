@@ -1,0 +1,12 @@
+.hero { padding:34px 0 18px; }
+.hero-copy,.hero-card { padding:30px; }
+.hero-copy { background:linear-gradient(135deg,#111827,#1f2937); color:#fff; border-radius:30px; box-shadow:var(--shadow-md); }
+.hero-copy p { color:#d1d5db; }
+.hero-copy h1 { margin-top:14px; font-size:clamp(40px,5vw,64px); line-height:1.02; }
+.hero-actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; }
+.hero-card h3 { font-size:24px; margin-bottom:8px; }
+.hero-card p { color:var(--muted); }
+.promo-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:24px; }
+.promo-item h3 { font-size:18px; margin-bottom:8px; }
+.home-section { padding:24px 0 68px; }
+@media (max-width:920px) { .promo-grid { grid-template-columns:1fr; } }

@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>Thanh toán | ModernFit</title>
+<link rel="stylesheet" href="./css/reset.css"/><link rel="stylesheet" href="./css/variables.css"/><link rel="stylesheet" href="./css/global.css"/><link rel="stylesheet" href="./css/components.css"/></head>
+<body><header id="siteHeader"></header><main class="page-wrap"><section class="container"><div class="section-head"><div><span class="kicker">Checkout</span><h1>Thanh toán / đặt hàng</h1></div></div>
+<div class="checkout-grid"><article class="checkout-card"><h2>Thông tin giao hàng</h2><form id="checkoutForm" class="auth-form">
+<div class="form-group"><label for="fullName">Họ và tên</label><input id="fullName" type="text" required placeholder="Nguyễn Văn A"/></div>
+<div class="form-group"><label for="phone">Số điện thoại</label><input id="phone" type="tel" required placeholder="0123456789"/></div>
+<div class="form-group"><label for="address">Địa chỉ</label><textarea id="address" required placeholder="Nhập địa chỉ nhận hàng"></textarea></div>
+<div class="form-group"><label for="paymentMethod">Phương thức thanh toán</label><select id="paymentMethod"><option value="cod">Thanh toán khi nhận hàng</option><option value="banking">Chuyển khoản</option></select></div>
+<button class="btn btn-primary btn-block" type="submit">Xác nhận mua hàng</button></form><div id="checkoutMessage"></div></article><div id="checkoutSummary"></div></div></section></main>
+<footer id="siteFooter"></footer><div id="toast" class="toast"></div><script type="module" src="./js/main.js"></script><script type="module" src="./js/pages/checkout.js"></script></body></html>

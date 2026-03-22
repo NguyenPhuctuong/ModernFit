@@ -1,0 +1,11 @@
+.detail-wrap { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.detail-card { padding:24px; }
+.detail-media { background:#fafaf9; border:1px solid var(--border); border-radius:22px; padding:24px; display:grid; place-items:center; }
+.detail-media img { max-height:420px; object-fit:contain; }
+.detail-info { display:grid; align-content:start; gap:14px; }
+.detail-info h1 { font-size:clamp(30px,4vw,44px); line-height:1.08; }
+.detail-meta { display:flex; flex-wrap:wrap; gap:10px; color:var(--muted); font-weight:700; }
+.detail-price { font-size:36px; font-weight:900; }
+.detail-desc { color:var(--muted); }
+.detail-actions { display:flex; gap:12px; flex-wrap:wrap; }
+@media (max-width:920px) { .detail-wrap { grid-template-columns:1fr; } }
